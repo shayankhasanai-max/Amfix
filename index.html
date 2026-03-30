@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amfix Academy | AC Technician Course | Kolathur, Kerala</title>
+    <meta
+      name="description"
+      content="Build a cool career with Amfix Academy's AC Technician Course in Kolathur, Kerala."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#home" aria-label="Amfix Academy home">AMFIX ACADEMY</a>
+        <nav>
+          <a href="#course">Course</a>
+          <a href="#modules">Modules</a>
+          <a href="#careers">Careers</a>
+          <a href="#location">Location</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="badge">Kolathur, Kerala</p>
+            <h1>Build a cool career as an AC technician</h1>
+            <p class="hero-copy">
+              Learn installation, maintenance, troubleshooting, and field service with practical
+              training at Amfix Academy.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#contact">Apply for Next Batch</a>
+              <a class="btn btn-ghost" id="mapSearchLink" target="_blank" rel="noopener">Open in Google Maps</a>
+            </div>
+            <div class="trust-row">
+              <span id="listingStatus"></span>
+              <span id="listingArea"></span>
+              <span id="listingRating"></span>
+            </div>
+          </div>
+          <aside class="map-card">
+            <h2>AC Lab Preview</h2>
+            <div class="ac-unit" aria-hidden="true">
+              <div class="ac-vent"></div>
+              <div class="air air-1"></div>
+              <div class="air air-2"></div>
+              <div class="air air-3"></div>
+              <div class="snow s-1"></div>
+              <div class="snow s-2"></div>
+              <div class="snow s-3"></div>
+            </div>
+            <ul>
+              <li><span>Academy</span><strong id="listingName"></strong></li>
+              <li><span>Course</span><strong id="courseName"></strong></li>
+              <li><span>Mode</span><strong>Practical + Theory</strong></li>
+              <li><span>Admissions</span><strong>Open</strong></li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="course" class="section">
+        <div class="container">
+          <h2>AC Technician Career Course</h2>
+          <p>
+            This course is designed for students who want fast, job-focused technical training.
+            You will work with real AC systems and field scenarios from day one.
+          </p>
+        </div>
+      </section>
+
+      <section id="modules" class="section alt">
+        <div class="container">
+          <h2>Course Modules</h2>
+          <div class="cards">
+            <article class="card">
+              <h3>Installation & Setup</h3>
+              <p>Indoor/outdoor unit mounting, copper piping, drainage, vacuuming, and testing.</p>
+            </article>
+            <article class="card">
+              <h3>Service & Maintenance</h3>
+              <p>Routine servicing, gas handling basics, performance checks, and safety workflows.</p>
+            </article>
+            <article class="card">
+              <h3>Troubleshooting</h3>
+              <p>Step-by-step diagnosis for low cooling, electrical faults, and component issues.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="careers" class="section">
+        <div class="container">
+          <h2>Career Outcomes</h2>
+          <div class="cards">
+            <article class="card">
+              <h3>Service Technician Roles</h3>
+              <p>Start with service centers, field teams, and residential AC maintenance work.</p>
+            </article>
+            <article class="card">
+              <h3>Freelance Opportunities</h3>
+              <p>Take independent AC service calls in your local area with practical confidence.</p>
+            </article>
+            <article class="card">
+              <h3>Interview Readiness</h3>
+              <p>Get guidance for technical interviews, customer handling, and job onboarding.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="location" class="section alt">
+        <div class="container location-grid">
+          <div>
+            <h2>Location</h2>
+            <p id="locationText"></p>
+            <a class="btn btn-primary" id="directionsLink" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+          <iframe
+            id="mapFrame"
+            title="Amfix Academy map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h2>Admissions Enquiry</h2>
+          <p>Share your details and our team will contact you with fees, duration, and batch timing.</p>
+          <div class="contact-box">
+            <p><strong>Academy:</strong> <span id="contactName"></span></p>
+            <p><strong>Service Area:</strong> <span id="contactArea"></span></p>
+            <p><strong>Google Maps:</strong> <a id="contactMapsLink" target="_blank" rel="noopener">View Listing</a></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Amfix Academy, Kolathur Kerala</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
